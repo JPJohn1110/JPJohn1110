@@ -1,77 +1,150 @@
+# 👾 João Pedro Santos 
+
+## Cientista de Dados | Sistemas de Informação | Machine Learning 
+
+<div align="justify">
+  
+
+**Desenvolvedor e Cientista de Dados**, faço pesquisa sobre Inteligência Artificial Tansformers e Modelos de Machine Learning, com experiência em Python, Java e C/C++. Atuo desde o desenvolvimento de aplicações web escaláveis e APIs até a implementação de soluções IoT, focando em eficiência técnica e inovação. Hoje pesquiso na área de IA e Administração de Redes.
+
+<br>
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:4B0082,50:6d28d9,100:a855f7&text=JOÃO%20PEDRO%20SANTOS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="BannerEu" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigues-j-p-s/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joao_jpsr)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jpsr.jpsantos@gmail.com)
+[![Lattes](https://img.shields.io/badge/Lattes-Curriculo-blue?style=for-the-badge)](https://lattes.cnpq.br/8364974943882621)
+
 </div>
 
+</div>
+
+## 🌟 Sobre Mim
+
+- 🎓 **Formação:** Bacharel em Sistemas de Informação e Técnico em Informática.
+- 💻 **Foco Atual:** Ciência de Dados, Machine Learning e Desenvolvimento Backend.
+- 🛠️ **Habilidades:** Linux, Automação (Bash), Redes, Análise de Dados e IoT.
+- 🎯 **Objetivo:** Unir desenvolvimento de software, redes e inteligência artificial para criar sistemas eficientes e inovadores.
+
+
+
+
+
+---
+
+
+
+### 🛠️ Tecnologias e Ferramentas
+
 <div align="center">
 
-# João Pedro Santos
+**Linguagens**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Cientista de Dados • Desenvolvedor de Software • Entusiasta de IA
+**Data Science & AI**<br>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black)
 
-Transformo dados e ideias em soluções de software — de aplicações e APIs a projetos de IoT e redes.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigues-j-p-s/)
-[![Instagram](https://img.shields.io/badge/Instagram-@joao__jpsr-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/joao_jpsr)
-[![E-mail](https://img.shields.io/badge/E--mail-Fale%20comigo-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jpsr.jpsantos@gmail.com)
-[![Currículo Lattes](https://img.shields.io/badge/Currículo-Lattes-315A9B?style=flat-square)](https://lattes.cnpq.br/8364974943882621)
+**Ferramentas e Outros**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 </div>
 
 ---
 
-## Sobre mim
+### 📊 GitHub Stats
 
-Sou bacharel em **Sistemas de Informação** e técnico em **Informática**. Tenho interesse em ciência de dados, inteligência artificial, Machine Learning, desenvolvimento backend e infraestrutura de redes. Gosto de trabalhar em projetos que conectam software, dados e hardware, sempre buscando soluções úteis e bem estruturadas.
 
-- **Interesses atuais:** Ciência de Dados, Machine Learning, backend, IA e segurança de redes.
-- **Experiência com:** Python, Java, C/C++, SQL, aplicações web, APIs e IoT.
-- **Também utilizo:** Linux, Bash, Docker e ferramentas de análise de dados.
+<p align="center">
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=JPJohn1110&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak"/>
+</p>
 
-## Tecnologias
+</details>
 
-**Linguagens**
+
+---
+
+### 🏆 Projetos em Destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚢 [NavalStrike](https://github.com/JPJohn1110/NavalStrike)
+
+> Jogo de Batalha Naval distribuído, permitindo partidas em rede.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-FF6B6B?style=flat-square&logo=wifi&logoColor=white)
+![Distributed](https://img.shields.io/badge/Distributed-4ECDC4?style=flat-square&logo=serverless&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ [Sistema Aéreo](https://github.com/JPJohn1110/Desenvolvimento-de-Sitemas-Corporativos)
+
+> Sistema completo para gestão de uma companhia aérea.
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Web](https://img.shields.io/badge/Web-47B784?style=flat-square&logo=html5&logoColor=white)
+![Enterprise](https://img.shields.io/badge/Enterprise-E63946?style=flat-square&logo=enterprise&logoColor=white)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 [Monitoramento IoT](https://github.com/JPJohn1110/IoT-monitoramento-de-mobilidade-leito-ch-o-master)
+
+> Protótipo IoT para monitoramento de mobilidade leito-chão.
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-34A853?style=flat-square&logo=internetofthings&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 [Data Warehouse](https://github.com/JPJohn1110/Projeto_DataWarehouse)
+
+> Data Warehouse para análise e estruturação de dados (IFNMG).
+
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![BI](https://img.shields.io/badge/BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Analytics](https://img.shields.io/badge/Analytics-FF6F00?style=flat-square&logo=googleanalytics&logoColor=white)
 
-**Dados e inteligência artificial**
+</td>
+</tr>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+<tr>
+<td width="50%" valign="top">
 
-**Desenvolvimento e ferramentas**
+### 📝 [Gerenciador de Requisições](https://github.com/JPJohn1110/GerenciadorDeRequisi-es)
+
+> Sistema de gestão de requisições com Dashboard e CRUD.
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 
-## Projetos em destaque
+</td>
+<td width="50%" valign="top">
 
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| [NavalStrike](https://github.com/JPJohn1110/NavalStrike) | Jogo de batalha naval com partidas distribuídas em rede. | Python · Redes |
-| [Sistema Aéreo](https://github.com/JPJohn1110/Desenvolvimento-de-Sitemas-Corporativos) | Sistema para gestão de uma companhia aérea. | Java · Web |
-| [Monitoramento IoT](https://github.com/JPJohn1110/IoT-monitoramento-de-mobilidade-leito-ch-o-master) | Protótipo para monitoramento de mobilidade leito-chão. | C++ · ESP32 · MQTT |
-| [Data Warehouse](https://github.com/JPJohn1110/Projeto_DataWarehouse) | Projeto de estruturação de dados para análise e BI. | SQL · Power BI |
-| [Gerenciador de Requisições](https://github.com/JPJohn1110/GerenciadorDeRequisi-es) | Aplicação de gestão de requisições com dashboard e operações CRUD. | Django · Docker · PostgreSQL |
+</td>
+</tr>
+</table>
 
-## GitHub
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JPJohn1110&theme=tokyonight&hide_border=true)](https://github.com/JPJohn1110)
-
-</div>
-
-<div align="center">
-
-*Obrigado por visitar meu perfil. Fique à vontade para explorar meus projetos ou entrar em contato.*
-
-</div>
+---
