@@ -21,7 +21,7 @@ Transformo dados e ideias em soluções de software — de aplicações e APIs a
 
 ## Sobre mim
 
-Sou bacharel em **Sistemas de Informação** e técnico em **Informática**. Tenho interesse em ciência de dados, inteligência artificial — incluindo Transformers e modelos de Machine Learning —, desenvolvimento backend e infraestrutura de redes. Gosto de trabalhar em projetos que conectam software, dados e hardware, sempre buscando soluções úteis e bem estruturadas.
+Sou bacharel em **Sistemas de Informação** e técnico em **Informática**. Tenho interesse em ciência de dados, inteligência artificial, Machine Learning, desenvolvimento backend e infraestrutura de redes. Gosto de trabalhar em projetos que conectam software, dados e hardware, sempre buscando soluções úteis e bem estruturadas.
 
 - **Interesses atuais:** Ciência de Dados, Machine Learning, backend, IA e segurança de redes.
 - **Experiência com:** Python, Java, C/C++, SQL, aplicações web, APIs e IoT.
