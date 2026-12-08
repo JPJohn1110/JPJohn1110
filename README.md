@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:050505,50:6d28d9,100:a855f7&text=JOÃO%20PEDRO&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Banner CLARA MIRIAN" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:4B0082,50:6d28d9,100:a855f7&text=JOÃO%20PEDRO%20SANTOS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="BannerEu" />
 </div>
 
 <div align="center">
